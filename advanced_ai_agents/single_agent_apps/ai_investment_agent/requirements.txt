@@ -1,0 +1,4 @@
+<!-- Development commit 0 -->
+agno>=2.2.10
+openai
+yfinance
