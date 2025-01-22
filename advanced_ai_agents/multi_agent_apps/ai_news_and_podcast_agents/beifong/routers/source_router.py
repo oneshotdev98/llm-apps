@@ -1,4 +1,3 @@
-# Development commit 0
 from fastapi import APIRouter, Body, Path, status
 from typing import List, Optional, Dict, Any
 from models.source_schemas import Source, SourceWithFeeds, Category, PaginatedSources, SourceCreate, SourceUpdate, SourceFeedCreate

@@ -1,4 +1,3 @@
-# Development commit 0
 from fastapi import APIRouter, Query
 from typing import List, Optional, Dict, Any
 from services.social_media_service import social_media_service

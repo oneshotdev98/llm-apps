@@ -1,4 +1,3 @@
-# Development commit 0
 from fastapi import APIRouter, Query
 from typing import List, Optional, Dict, Any
 from models.article_schemas import Article, PaginatedArticles

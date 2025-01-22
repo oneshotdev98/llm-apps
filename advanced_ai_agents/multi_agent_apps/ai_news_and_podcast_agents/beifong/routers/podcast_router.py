@@ -1,4 +1,3 @@
-# Development commit 0
 from fastapi import APIRouter, HTTPException, File, UploadFile, Body, Query, Path
 from fastapi.responses import FileResponse
 from typing import List, Optional
