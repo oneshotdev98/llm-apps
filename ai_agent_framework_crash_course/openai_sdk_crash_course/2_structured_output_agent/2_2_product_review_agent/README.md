@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # Product Review Agent
 
 A complex structured output agent demonstrating advanced Pydantic schemas for product review analysis.

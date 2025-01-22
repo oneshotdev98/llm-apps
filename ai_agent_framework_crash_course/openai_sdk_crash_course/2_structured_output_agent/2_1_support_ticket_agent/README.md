@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # Support Ticket Agent
 
 A structured output agent demonstrating Pydantic schema-based responses for customer support ticket creation.
