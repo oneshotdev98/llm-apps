@@ -1,0 +1,6 @@
+<!-- Development commit 0 -->
+composio
+agno>=2.2.10
+streamlit
+composio-agno
+together
