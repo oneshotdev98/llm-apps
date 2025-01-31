@@ -1,3 +1,4 @@
+<!-- Development commit 0 -->
 # 🎯 Tutorial 2: Structured Output Agent
 
 Learn how to create agents that return **type-safe, structured data** using Pydantic models. This tutorial teaches you how to ensure your agents return consistent, validated JSON responses that your applications can reliably process.
