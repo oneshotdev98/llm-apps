@@ -1,0 +1,7 @@
+<!-- Development commit 0 -->
+agno>=2.2.10
+streamlit
+qdrant-client
+openai
+pypdf
+duckduckgo-search
