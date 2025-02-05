@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ## 🎙️ Voice RAG with OpenAI SDK
 
 ### 🎓 FREE Step-by-Step Tutorial 

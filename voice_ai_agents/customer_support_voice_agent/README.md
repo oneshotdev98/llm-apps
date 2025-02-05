@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎙️ Customer Support Voice Agent
 
 ### 🎓 FREE Step-by-Step Tutorial 
