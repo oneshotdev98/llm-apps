@@ -1,3 +1,4 @@
+<!-- Development commit 0 -->
 # ⚡ Function Tools
 
 Function tools are **custom Python functions** that you create and integrate into your agents. This is the most flexible and commonly used approach for adding specific capabilities to your agents.
