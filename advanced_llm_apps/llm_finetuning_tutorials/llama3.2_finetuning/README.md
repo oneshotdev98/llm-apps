@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ## 🦙 Finetune Llama 3.2 in 30 Lines of Python
 
 ### 🎓 FREE Step-by-Step Tutorial 

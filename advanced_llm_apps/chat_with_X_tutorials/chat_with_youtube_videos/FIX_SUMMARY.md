@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # YouTube Transcript API Fix Summary
 
 ## 🔍 Issues Identified and Fixed
