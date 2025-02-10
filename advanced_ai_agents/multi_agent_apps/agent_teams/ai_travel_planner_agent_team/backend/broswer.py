@@ -1,4 +1,3 @@
-# Development commit 0
 
 
 from config.logger import setup_logging

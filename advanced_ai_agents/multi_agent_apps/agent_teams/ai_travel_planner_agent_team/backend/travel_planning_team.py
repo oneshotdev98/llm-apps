@@ -1,4 +1,3 @@
-# Development commit 0
 from fast_flights import FlightData, Passengers, Result, get_flights
 
 result: Result = get_flights(

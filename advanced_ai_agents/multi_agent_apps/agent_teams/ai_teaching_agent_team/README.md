@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 👨‍🏫 AI Teaching Agent Team
 
 ### 🎓 FREE Step-by-Step Tutorial 
