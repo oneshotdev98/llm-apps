@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ## 📈 AI Investment Agent
 
 ### 🎓 FREE Step-by-Step Tutorial 

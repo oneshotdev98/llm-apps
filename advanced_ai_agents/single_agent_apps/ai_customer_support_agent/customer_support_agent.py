@@ -1,4 +1,3 @@
-# Development commit 0
 import streamlit as st
 from openai import OpenAI
 from mem0 import Memory

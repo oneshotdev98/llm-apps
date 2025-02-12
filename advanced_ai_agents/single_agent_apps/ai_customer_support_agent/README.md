@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ## 🛒 AI Customer Support Agent with Memory
 
 ### 🎓 FREE Step-by-Step Tutorial 
