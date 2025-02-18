@@ -1,4 +1,3 @@
-# Development commit 0
 import os
 from pathlib import Path
 from dotenv import load_dotenv

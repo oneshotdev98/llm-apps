@@ -1,4 +1,3 @@
-# Development commit 0
 import feedparser
 from datetime import datetime
 import hashlib

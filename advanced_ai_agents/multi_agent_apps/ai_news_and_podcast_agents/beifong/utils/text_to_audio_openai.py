@@ -1,4 +1,3 @@
-# Development commit 0
 import os
 from typing import List, Optional, Tuple, Dict, Any
 import tempfile
