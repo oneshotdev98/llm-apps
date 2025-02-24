@@ -1,0 +1,8 @@
+<!-- Development commit 0 -->
+scrapegraphai
+playwright
+langchain-community
+streamlit-chat
+streamlit
+crewai
+ollama
