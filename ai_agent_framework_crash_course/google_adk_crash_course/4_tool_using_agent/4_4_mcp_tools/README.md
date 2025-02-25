@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🌐 MCP Tools Integration
 
 Welcome to the **Model Context Protocol (MCP)** integration guide! This example demonstrates how to connect your ADK agents with external data sources and tools through the standardized MCP protocol.

@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🔍 Built-in Tools
 
 Google ADK provides powerful **pre-built tools** that are optimized for performance and reliability. These tools integrate seamlessly with Gemini models and provide essential capabilities like web search and code execution.

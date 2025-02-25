@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🔗 Third-party Tools
 
 Third-party tools allow you to integrate **existing tool ecosystems** from frameworks like LangChain, CrewAI, and others. This dramatically expands your agent's capabilities by leveraging battle-tested tools from the broader AI community.
