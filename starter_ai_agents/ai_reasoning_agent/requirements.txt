@@ -1,0 +1,5 @@
+<!-- Development commit 0 -->
+agno
+ollama
+fastapi
+uvicorn
