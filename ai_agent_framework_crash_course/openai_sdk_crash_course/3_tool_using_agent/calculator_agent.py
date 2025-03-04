@@ -1,4 +1,3 @@
-# Development commit 0
 """
 OpenAI Agents SDK Tutorial 3: Tool Using Agent - Calculator
 

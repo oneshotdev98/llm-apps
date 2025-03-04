@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎙️ Tutorial 11: Voice Agents
 
 Master voice-enabled AI agents with the OpenAI Agents SDK! This tutorial demonstrates how to build conversational voice agents using speech-to-text, text-to-speech, and intelligent agent workflows for natural voice interactions.
