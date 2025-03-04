@@ -1,4 +1,3 @@
-# Development commit 0
 import streamlit as st
 import requests
 from anthropic import Anthropic
