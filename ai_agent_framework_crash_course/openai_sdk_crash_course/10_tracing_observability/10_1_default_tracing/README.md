@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # Default Tracing
 
 Demonstrates the built-in automatic tracing system that captures all agent workflow events without any setup required.
