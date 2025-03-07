@@ -1,4 +1,3 @@
-# Development commit 0
 from agno.agent import Agent
 from agno.models.openai import OpenAIChat
 from pydantic import BaseModel, Field

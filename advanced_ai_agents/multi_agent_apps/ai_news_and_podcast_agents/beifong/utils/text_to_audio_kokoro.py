@@ -1,4 +1,3 @@
-# Development commit 0
 # ruff: noqa: E402
 import os
 import warnings

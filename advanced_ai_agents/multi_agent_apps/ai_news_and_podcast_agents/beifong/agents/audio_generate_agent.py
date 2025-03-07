@@ -1,4 +1,3 @@
-# Development commit 0
 from agno.agent import Agent
 import os
 from datetime import datetime

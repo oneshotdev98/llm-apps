@@ -1,4 +1,3 @@
-# Development commit 0
 from typing import List
 from agno.agent import Agent
 from agno.models.openai import OpenAIChat
