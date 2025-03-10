@@ -1,3 +1,4 @@
+<!-- Development commit 0 -->
 # TripCraft AI - Agent Architecture
 
 TripCraft AI uses a sophisticated multi-agent system powered by Agno to create personalized travel experiences. This document explains the different agents and their roles in the system.
