@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎯 Tutorial 6.3: Tool Execution Callbacks
 
 ## 🎯 What You'll Learn

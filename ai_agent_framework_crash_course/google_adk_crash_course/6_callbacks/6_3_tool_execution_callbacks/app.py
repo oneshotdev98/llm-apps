@@ -1,4 +1,3 @@
-# Development commit 0
 #!/usr/bin/env python3
 """
 Streamlit App for Tool Execution Callbacks Demo
