@@ -1,4 +1,3 @@
-# Development commit 0
 from typing import Any
 
 from rich.console import Console, Group

@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🚀 OpenAI Agents SDK Crash Course
 
 A comprehensive tutorial series for learning OpenAI's Agents SDK from basics to advanced concepts. This crash course is designed to take you from zero to hero in building AI agents with the OpenAI Agents SDK.

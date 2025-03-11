@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎧 Self-Guided AI Audio Tour Agent
 
 ### 🎓 FREE Step-by-Step Tutorial 
