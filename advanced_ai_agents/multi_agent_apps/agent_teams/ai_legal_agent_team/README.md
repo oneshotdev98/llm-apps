@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 👨‍⚖️ AI Legal Agent Team
 
 ### 🎓 FREE Step-by-Step Tutorial 

@@ -1,4 +1,3 @@
-# Development commit 0
 """Custom tools for the Battle Card Pipeline.
 
 Provides HTML battle card generation and comparison chart creation.

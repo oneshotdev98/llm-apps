@@ -1,4 +1,3 @@
-# Development commit 0
 """
 On-Page SEO Audit & Optimization Team built with Google ADK.
 

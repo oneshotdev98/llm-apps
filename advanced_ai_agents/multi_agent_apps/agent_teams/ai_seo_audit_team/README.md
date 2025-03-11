@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🔍 AI SEO Audit Team
 
 ### 🎓 FREE Step-by-Step Tutorial 

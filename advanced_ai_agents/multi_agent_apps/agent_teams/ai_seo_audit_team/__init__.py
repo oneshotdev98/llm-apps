@@ -1,4 +1,3 @@
-# Development commit 0
 """AI SEO Audit Team package."""
 
 from .agent import root_agent
