@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🧠 Tutorial 5: Memory Agents - Sessions, State & Events
 
 Welcome to the memory and session management tutorial! This tutorial teaches you how to create AI agents that can remember conversations, maintain context, and provide personalized experiences across multiple interactions.

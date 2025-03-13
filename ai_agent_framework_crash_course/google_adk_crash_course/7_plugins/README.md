@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🔌 Tutorial 7: Plugins
 
 ## 🎯 What You'll Learn

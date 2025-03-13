@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎯 Tutorial 1: Your First ADK Agent
 
 Welcome to your first step in the Google ADK journey! This tutorial introduces you to the fundamental concept of creating a simple AI agent using Google's Agent Development Kit.

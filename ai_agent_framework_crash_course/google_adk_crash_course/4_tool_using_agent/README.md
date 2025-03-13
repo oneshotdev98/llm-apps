@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎯 Tutorial 4: Tool Using Agent
 
 Welcome to the world of tools! This tutorial teaches you how to create agents that can use **different types of tools** to perform specific tasks. This is where your agents become truly powerful and capable of real-world actions.
