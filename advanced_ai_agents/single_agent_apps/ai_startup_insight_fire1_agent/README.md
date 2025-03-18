@@ -1,3 +1,4 @@
+<!-- Development commit 0 -->
 # 🔥 AI Startup Insight with Firecrawl FIRE-1 Agent
 
 An advanced web extraction and analysis tool built using Firecrawl's FIRE-1 agent + extract v1 endpoint and the Agno Agent framework to get details of a new startup instantly! This application automatically extracts structured data from startup websites and provides AI-powered business analysis, making it easy to gather insights about companies without manual research.
