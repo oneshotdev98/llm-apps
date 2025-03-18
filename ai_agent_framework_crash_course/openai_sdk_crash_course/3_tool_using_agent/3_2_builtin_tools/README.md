@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # Built-in Tools Agent
 
 Demonstrates using OpenAI Agents SDK built-in tools like WebSearchTool and CodeInterpreterTool.

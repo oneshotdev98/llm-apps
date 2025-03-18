@@ -1,4 +1,3 @@
-# Development commit 0
 from agents import Agent
 
 # Define specialized translation agents
