@@ -1,4 +1,3 @@
-# Development commit 0
 from windows_use.agent.tools.views import Click, Type, Launch, Scroll, Drag, Move, Shortcut, Key, Wait, Scrape,Done, Clipboard, Shell
 from windows_use.desktop import Desktop
 from humancursor import SystemCursor

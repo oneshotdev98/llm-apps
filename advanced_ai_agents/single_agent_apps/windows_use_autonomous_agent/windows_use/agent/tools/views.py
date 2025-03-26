@@ -1,4 +1,3 @@
-# Development commit 0
 from pydantic import BaseModel,Field
 from typing import Literal
 

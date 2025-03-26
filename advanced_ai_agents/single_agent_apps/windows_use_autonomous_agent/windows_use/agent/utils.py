@@ -1,4 +1,3 @@
-# Development commit 0
 from langchain_core.messages import BaseMessage,HumanMessage
 from windows_use.agent.views import AgentData
 import ast

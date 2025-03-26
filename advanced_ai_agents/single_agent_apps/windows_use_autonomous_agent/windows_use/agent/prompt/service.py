@@ -1,4 +1,3 @@
-# Development commit 0
 from windows_use.agent.registry.views import ToolResult
 from windows_use.agent.views import AgentStep, AgentData
 from windows_use.desktop.views import DesktopState

@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ```xml
 <Option>
     <Evaluate>{evaluate}</Evaluate>
