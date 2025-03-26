@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 ```xml
 <Observation>
 Execution Step: ({steps}/{max_steps})

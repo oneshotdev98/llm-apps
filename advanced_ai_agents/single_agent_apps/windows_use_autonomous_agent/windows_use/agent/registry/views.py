@@ -1,4 +1,3 @@
-# Development commit 0
 from pydantic import BaseModel
 from typing import Callable
 

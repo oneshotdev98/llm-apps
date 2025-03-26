@@ -1,4 +1,3 @@
-# Development commit 0
 import streamlit as st
 from openai import OpenAI
 from agno.agent import Agent as AgnoAgent

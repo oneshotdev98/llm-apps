@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎮 AI 3D PyGame Visualizer with DeepSeek R1
 
 ### 🎓 FREE Step-by-Step Tutorial 
