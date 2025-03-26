@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 <div align="center">
 
   <h1>🪟 Windows Use Autonomous Agent</h1>

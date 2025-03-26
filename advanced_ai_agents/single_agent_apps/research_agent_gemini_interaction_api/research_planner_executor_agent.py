@@ -1,4 +1,3 @@
-# Development commit 0
 """Research Planner using Gemini Interactions API - demonstrates stateful conversations, model mixing, and background execution."""
 
 import streamlit as st, time, re

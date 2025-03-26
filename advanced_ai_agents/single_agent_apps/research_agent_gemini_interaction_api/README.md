@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🔬 AI Research Planner & Executor Agent with Google's Interactions API
 
 A streamlined multi-phase research agent built with **Google's Interactions API** that demonstrates stateful conversations, model mixing, background execution, and automatic infographic generation.
