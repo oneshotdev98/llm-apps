@@ -1,3 +1,4 @@
+// Development commit 0
 import * as React from 'react';
 const SVGComponent = props => (
    <svg xmlns="http://www.w3.org/2000/svg" width={736} height={736} {...props}>
