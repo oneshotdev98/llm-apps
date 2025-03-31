@@ -1,4 +1,3 @@
-# Development commit 0
 
 def search_news(google_news, keyword):
     resutls = google_news.get_news(keyword)

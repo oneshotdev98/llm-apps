@@ -1,4 +1,3 @@
-# Development commit 0
 from fastapi import APIRouter, Query, Path, Body, status
 from typing import List, Optional, Dict
 from models.tasks_schemas import Task, TaskCreate, TaskUpdate, TaskStats, TASK_TYPES
