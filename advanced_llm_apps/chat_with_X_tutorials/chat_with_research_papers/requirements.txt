@@ -1,0 +1,6 @@
+<!-- Development commit 0 -->
+streamlit 
+agno
+arxiv
+openai
+pypdf

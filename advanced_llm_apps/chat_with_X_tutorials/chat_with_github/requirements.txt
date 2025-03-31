@@ -1,0 +1,3 @@
+<!-- Development commit 0 -->
+streamlit
+embedchain[github]
