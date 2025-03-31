@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # Deep Research Agent with OpenAI Agents SDK and Firecrawl
 
 ### 🎓 FREE Step-by-Step Tutorial 

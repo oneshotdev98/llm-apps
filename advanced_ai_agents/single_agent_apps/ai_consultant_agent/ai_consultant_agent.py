@@ -1,4 +1,3 @@
-# Development commit 0
 import logging
 from typing import Dict, Any, List, Union
 from dataclasses import dataclass

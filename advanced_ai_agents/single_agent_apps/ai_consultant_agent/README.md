@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🤝 AI Consultant Agent with Google ADK 
 
 ### 🎓 FREE Step-by-Step Tutorial 
