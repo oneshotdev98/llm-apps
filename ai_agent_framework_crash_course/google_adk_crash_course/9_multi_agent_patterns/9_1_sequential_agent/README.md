@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # 🎯 Tutorial 9.1: Sequential Agents - Business Implementation Plan Generator
 
 ## 🎯 What You'll Learn

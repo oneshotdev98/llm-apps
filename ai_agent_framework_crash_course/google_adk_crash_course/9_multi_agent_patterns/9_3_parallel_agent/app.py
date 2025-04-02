@@ -1,4 +1,3 @@
-# Development commit 0
 import streamlit as st
 import asyncio
 from agent import market_snapshot_team, gather_market_snapshot

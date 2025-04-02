@@ -1,4 +1,3 @@
-# Development commit 0
 from typing import Dict, Any
 import inspect
 from dotenv import load_dotenv
