@@ -1,4 +1,3 @@
-// Development commit 0
 import React from 'react';
 
 const PodcastAssetsToggle = ({ isVisible, onClick }) => {

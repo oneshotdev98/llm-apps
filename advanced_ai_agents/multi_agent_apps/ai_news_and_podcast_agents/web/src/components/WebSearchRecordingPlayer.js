@@ -1,4 +1,3 @@
-// Development commit 0
 import React, { useEffect, useState } from 'react';
 import api from '../services/api';
 

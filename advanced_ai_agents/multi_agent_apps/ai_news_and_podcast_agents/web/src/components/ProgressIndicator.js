@@ -1,4 +1,3 @@
-// Development commit 0
 import React from 'react';
 
 const ProgressIndicator = ({ progress, message, type, elapsed }) => {
